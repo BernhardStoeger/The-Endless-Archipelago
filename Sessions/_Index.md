@@ -138,8 +138,8 @@ Elias Veyne, Marrow's Grace, compass, oath, recruitment, session 1 opening.
 
 ### Locations
 - **Aldermere Isle** — medium island at the archipelago's main trade
-  chokepoint; one major city (Aldermere) plus coastal/interior villages.
-  *[proposed setting — not yet in campaign notes]*
+  chokepoint; one major city (Aldermere) plus coastal/interior villages
+  ([[Locations/Aldermere Isle|Aldermere Isle]]). *[proposed setting]*
 - **City of Aldermere** — harbor, market, throne hall, docks; districts TBD.
 - **The strait** — chokepoint between inner archipelago and outer shoals;
   "killbox" for the convoy raid.

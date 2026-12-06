@@ -28,15 +28,7 @@ Rourke Steel, the lieutenant who threatened the players in Session 1 [1], has be
 
 ## Setting: Aldermere Isle
 
-*(Proposed — not yet in campaign notes.)*
-
-- **Size:** Medium island. Not huge. One major city (**Aldermere**) with many smaller villages along the coast and interior.
-- **Strategic role:** Sits at a **chokepoint** — a natural strait where currents between the inner archipelago and the outer shoals converge. Whoever controls it controls the main trade lane.
-- **Culture:** Mercantile and ritualistic. The king's legitimacy is tied to keeping the trade routes open (a "Keeper of the Passage" role). Strong oral tradition of contracts and oaths. Navigation, tide-reading, and trade law are central to identity.
-- **The city of Aldermere:** A single major city — harbor, market, throne hall, docks, a few districts. Large enough for political intrigue, small enough that the players can walk through it and feel the tension.
-- **The villages:** Smaller settlements on the coast and interior. Fishing, farming, some small-scale trade. This is where Vessa's agents recruit and where Maren tries to build her coalition.
-
----
+*Location reference: [[Locations/Aldermere Isle|Aldermere Isle]]. [proposed] — not yet established campaign canon.*
 
 ## Characters
 
@@ -301,3 +293,4 @@ The players win the fight *and* the argument. Both. Rourke is the final *combat*
 - [5] `Factions/The Free Captains.md` and `Factions/Infos/The Code of the Tides.md` — Free Captains, the Code, Elias's stance.
 - [6] `NPCs/Captain Elias Veyne/Captain Elias Veyne Backstory.md` — Elias's Iron Fleet past, the divine entity, the crew's departure.
 - [7] `Custom Statblocks/Iron Fleet/Lieutenant Rourke Steel.md` — Rourke's stat block, CR 6.
+- [8] `Locations/Aldermere Isle.md` — the arc's setting: the strait, the city of Aldermere, the villages, the succession crisis. *[proposed]*

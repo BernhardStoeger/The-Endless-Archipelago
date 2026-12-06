@@ -14,7 +14,7 @@ The campaign's central tension is freedom of the seas versus tyranny and control
 - The archipelago was largely created by the **Great Drowning**, a cataclysmic flood (see [[The Drowned God's Cult]]).
 - Power over the seas is contested by four rival factions: the **Iron Fleet** (law and tribute), the **Free Captains** (freedom and the Code), the **Pirate King's Red Legion** (terror), and the **Drowned God's Cult** (awakening a sealed god).
 - The **Tideborn Monks** stand apart — ascetics who see the sea as a sacred cycle of birth and death, heal drowning victims, warn of storms, and unofficially enforce the Free Captains' Code ([[The Tideborn Monks]]).
-- Key anchor locations named across the notes: **Driftwood Isle** (starting island — the port town of Harbor's Rest plus the villages of Gullspit and The Anvil; see [[Locations/Driftwood Isle]]), **Veldros on the Sovereign's Spire** (Iron Fleet capital), **Scarlet Isle** (Red Legion), the **Veil Islands** (Tideborn Monks), the **Whirlpool Archipelago** (Free Captains), and **Aldermere Isle** (planned arc setting).
+- Key anchor locations named across the notes: **Driftwood Isle** (starting island — the port town of Harbor's Rest plus the villages of Gullspit and The Anvil; see [[Locations/Driftwood Isle]]), **Veldros on the Sovereign's Spire** (Iron Fleet capital), **Scarlet Isle** (Red Legion), the **Veil Islands** (Tideborn Monks), the **Whirlpool Archipelago** (Free Captains), and **Aldermere Isle** (planned arc setting — the trade-chokepoint island of the Aldermere Arc, with the city of Aldermere and the strait; see [[Locations/Aldermere Isle]]).
 
 ## Player Characters
 
@@ -51,15 +51,12 @@ Ongoing threads drawn from the prepared material (all currently *planned*):
 
 ## Campaign Documentation
 
-Category indexes for detailed discovery (each lists its documents, summaries, keywords, and links):
-
 - [[NPCs/_Index|NPCs]] — Captain Elias Veyne, Aris Thorne, and supporting backstory/clue documents.
 - [[Factions/_Index|Factions]] — the five factions plus The Code of the Tides.
 - [[Sessions/_Index|Sessions]] — Session 1 (Driftwood Isle) and the Aldermere Arc plan, with status, events, NPCs, encounters, and unresolved threads.
 - [[Custom Statblocks/_Index|Custom Statblocks]] — custom creature statblocks by faction (currently Lt. Rourke Steel, CR 6).
 - [[Ideas/_Index|Ideas]] — concept material such as the Orchester Ship.
-
-- [[Locations/_Index|Locations]] — the starting island, Driftwood Isle, and its settlements (Harbor's Rest, Gullspit, The Anvil, Widow's Hook).
+- [[Locations/_Index|Locations]] — Driftwood Isle (the starting island and its settlements: Harbor's Rest, Gullspit, The Anvil, Widow's Hook) and Aldermere Isle (the planned arc setting: the city of Aldermere, the strait, and the outer villages).
 
 ## Knowledge Navigation
 

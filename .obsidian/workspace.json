@@ -13,12 +13,12 @@
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": "Locations/_Index.md",
-                "bFile": "Locations/_Index.md",
+                "aFile": "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
+                "bFile": "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
                 "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: _Index  (Working Tree)"
+              "title": "Diff: Aldermere Arc Plan  (Working Tree)"
             }
           }
         ]
@@ -198,6 +198,8 @@
   },
   "active": "a161b41ff9cae750",
   "lastOpenFiles": [
+    "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
+    "Locations/Aldermere Isle.md",
     "Locations/_Index.md",
     "Sessions/First Session/First Session.md",
     "Locations/Driftwood Isle.md",
@@ -211,7 +213,6 @@
     "Factions/_Index.md",
     "Factions/Infos/The Code of the Tides.md",
     "Factions/The Free Captains.md",
-    "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
     "Ideas/_Index.md",
     "Ideas/Orchester Ship.md",
     "Factions/The Drowned God's Cult.md",
@@ -227,7 +228,6 @@
     "Custom Statblocks/_Index.md.md",
     "Encounters",
     "Ideas",
-    "Sessions/_Index.md.md",
     "sessions/Aldermere Arc",
     "Sessions/Aldermere Arc",
     "Pictures/Captain Elias Veyne.webp",
