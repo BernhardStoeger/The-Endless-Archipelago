@@ -36,13 +36,19 @@
 - **Aliases**: Not documented.
 - **Summary**: Lawful neutral primary enforcer of law and order across the archipelago, operating like a naval police force; collects tributes from islands in exchange for protection from raiders, rebellions, and monsters. A shield and a shackle — islands that defy their rule risk being left vulnerable.
 - **Goals**: Enforce law and order; collect tribute; protect islands; maintain monopoly on navigation charts.
-- **Leadership**: The High Marshal (resides in the citadel on the Sovereign's Spire); the Black Brigades (elite enforcers, known for torturing dissenters). Sergeant Dain of the Black Brigade is a disgraced officer who now sails with the Free Captains (per [[The Code of the Tides]]).
+- **Leadership**: Grand Admiral Ostrid Kettel (head of the Fleet, ex-Free Captains commodore) [proposed]; the contested/empty High Marshal seat (Sovereign's Spire citadel); Adjudicator Haline Voss (Ledger Office), Brigade-Commander Marcus Dorne (Black Brigades), Quartermaster-General Ilsa Brand (charts/shipyards) [proposed]. Sergeant Dain of the Black Brigade is a disgraced officer who now sails with the Free Captains (per [[The Code of the Tides]]).
 - **Territory**: The capital city of Veldros on the Sovereign's Spire; outposts and occupied islands across the archipelago.
 - **Allies**: Islands paying tribute (under threat); not otherwise documented.
 - **Enemies**: The Free Captains (oppose their rule and taxes); the Red Legion (raids their outposts); infiltrated by agents of the Drowned God's Cult.
 - **Influence**: Heavy-handed rule resented by many; proprietary navigation charts (only they possess them); slow bureaucracy; player hooks include recruitment to root out rebellion/smuggling or being accused of crimes.
-- **Storylines**: Iron Fleet-occupied islands; root out rebellion or smuggling; accused-of-crimes quest; cult infiltration; Code debates over raiding their supply ships.
-- **Keywords**: Iron Fleet, Veldros, Sovereign's Spire, High Marshal, Black Brigades, tribute, navigation charts, lawful neutral, naval police.
+- **Storylines**: Iron Fleet-occupied islands; root out rebellion or smuggling; accused-of-crimes quest; cult infiltration; Code debates over raiding their supply ships; tribute ledger corruption (see [[Tribute Ledger Corruption]]); the vacant High Marshal seat and the Writ Vote (Conclave of Writs) [proposed].
+- **Keywords**: Iron Fleet, Veldros, Sovereign's Spire, High Marshal, Black Brigades, tribute, navigation charts, lawful neutral, naval police, Ostrid Kettel, Haline Voss, Marcus Dorne, Ilsa Brand, White Brigades, tribute ledger, Writ Vote, Conclave of Writs.
+
+## Tribute Ledger Corruption [proposed]
+
+- **Document**: `Factions/Tribute Ledger Corruption.md` — [[Tribute Ledger Corruption]]
+- **Summary**: Three-layer corruption scheme inside the Iron Fleet's tribute ledger: embezzlement, deliberate framing of the Black Brigades, and Drowned God's Cult clerks re-routing protection funds to awaken Kraken's Maw. Includes in-play discovery routes and three endgame options.
+- **Keywords**: tribute ledger, ghost islands, framing, Perrin Hask, Adjudicator Voss, cult infiltration, audit.
 
 ## The Pirate King's Red Legion
 

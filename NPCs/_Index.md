@@ -32,6 +32,36 @@ Index of NPC documents for discovery. For full details, open the linked document
 | **Storylines** | Old crew's departure and regret; the Iron Fleet ambush; the logbook entry clue |
 | **Keywords** | first mate, Tideborn Monk, logbook entry, old crew, navigator, redemption, "Elias was not the monster they feared" |
 
+## Grand Admiral Ostrid Kettel [proposed]
+
+|                   |                                                                                                                                                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Name**          | Grand Admiral Ostrid Kettel                                                                                                                                                                                                                                                              |
+| **Aliases**       | "The Iron Hand of the Fleet" (proposed)                                                                                                                                                                                                                                                  |
+| **Document**      | `NPCs/Grand Admiral Ostrid Kettel.md` — [[Grand Admiral Ostrid Kettel]]                                                                                                                                                                                                                  |
+| **Summary**       | Supreme commander of the Iron Fleet, above the contested High Marshal seat. Ex-Free Captains commodore court-martialed after a raid he refused to abort; a true believer in order-at-any-price who respects competence over rank. Would recruit capable captains, including Elias Veyne. |
+| **Role**          | Head of the Iron Fleet; backing Soren in the Aldermere succession crisis                                                                                                                                                                                                                 |
+| **Factions**      | Iron Fleet (current); Free Captains (former)                                                                                                                                                                                                                                             |
+| **Locations**     | Veldros, Sovereign's Spire (citadel Admiralty)                                                                                                                                                                                                                                           |
+| **Relationships** | Haline Voss (relies on, suspects); Marcus Dorne (instrument/problem); Ilsa Brand (values); Elias Veyne (old acquaintance, recruitment target)                                                                                                                                            |
+| **Storylines**    | The contested High Marshal seat; the coming Black Brigades purge; the offer to Elias                                                                                                                                                                                                     |
+| **Keywords**      | Grand Admiral, Kettel, order-at-any-price, mutiny trials, missing hand, Aldermere, Soren, [proposed]                                                                                                                                                                                     |
+
+## Adjudicator Haline Voss [proposed]
+
+| | |
+|---|---|
+| **Name** | Adjudicator Haline Voss |
+| **Aliases** | — |
+| **Document** | `NPCs/Adjudicator Haline Voss.md` — [[Adjudicator Haline Voss]] |
+| **Summary** | Head of the Iron Fleet's Ledger Office; cold, meticulous, not corrupt but weaponizes the ledger to protect the system. Cultivates the Black Brigades' villainy to justify a coming purge; whether she serves a higher master (including the Cult) is an open DM mystery. |
+| **Role** | Head of the Ledger Office; the real power behind Fleet bureaucracy |
+| **Factions** | Iron Fleet (Ledger Office) |
+| **Locations** | Veldros, Sovereign's Spire (citadel) |
+| **Relationships** | Ostrid Kettel (serves, suspects); Marcus Dorne (cultivated scapegoat); Ilsa Brand (tolerated auditor); Perrin Hask (controlled informant) |
+| **Storylines** | Tribute ledger layers 1–3; the audit that kills; endgame leverage |
+| **Keywords** | Adjudicator, Voss, Ledger Office, audits, ledger forgeries, framing, [proposed] |
+
 ## Supporting Documents
 
 ### Captain Elias Veyne Backstory
@@ -53,3 +83,4 @@ Index of NPC documents for discovery. For full details, open the linked document
 
 - **Faction naming:** The NPC documentation now consistently uses **Free Captains** (the "Free Sails"/"Free Sail" variants in the clues document were reconciled to "Free Captains" per the DM). Note: `Factions/Infos/The Code of the Tides.md` still contains three "Free Sail ally" occurrences that may need reconciling for full consistency.
 - The **Old Crew** note is a stub; no other old crew members are documented yet.
+- Kettel, Voss, Dorne, Brand, and Hask are new [proposed] NPCs tied to the Iron Fleet expansion; see [[Tribute Ledger Corruption]].
