@@ -14,7 +14,7 @@ The campaign's central tension is freedom of the seas versus tyranny and control
 - The archipelago was largely created by the **Great Drowning**, a cataclysmic flood (see [[The Drowned God's Cult]]).
 - Power over the seas is contested by four rival factions: the **Iron Fleet** (law and tribute), the **Free Captains** (freedom and the Code), the **Pirate King's Red Legion** (terror), and the **Drowned God's Cult** (awakening a sealed god).
 - The **Tideborn Monks** stand apart — ascetics who see the sea as a sacred cycle of birth and death, heal drowning victims, warn of storms, and unofficially enforce the Free Captains' Code ([[The Tideborn Monks]]).
-- Key anchor locations named across the notes: **Driftwood Isle / Harbor's Rest** (starting island), **Veldros on the Sovereign's Spire** (Iron Fleet capital), **Scarlet Isle** (Red Legion), the **Veil Islands** (Tideborn Monks), the **Whirlpool Archipelago** (Free Captains), and **Aldermere Isle** (planned arc setting).
+- Key anchor locations named across the notes: **Driftwood Isle** (starting island — the port town of Harbor's Rest plus the villages of Gullspit and The Anvil; see [[Locations/Driftwood Isle]]), **Veldros on the Sovereign's Spire** (Iron Fleet capital), **Scarlet Isle** (Red Legion), the **Veil Islands** (Tideborn Monks), the **Whirlpool Archipelago** (Free Captains), and **Aldermere Isle** (planned arc setting).
 
 ## Player Characters
 
@@ -59,12 +59,14 @@ Category indexes for detailed discovery (each lists its documents, summaries, ke
 - [[Custom Statblocks/_Index|Custom Statblocks]] — custom creature statblocks by faction (currently Lt. Rourke Steel, CR 6).
 - [[Ideas/_Index|Ideas]] — concept material such as the Orchester Ship.
 
+- [[Locations/_Index|Locations]] — the starting island, Driftwood Isle, and its settlements (Harbor's Rest, Gullspit, The Anvil, Widow's Hook).
+
 ## Knowledge Navigation
 
 - Start here for the campaign overview and to find the right category.
 - Each **category index** (`_Index.md`) is the discovery layer: it lists the documents in that category with short summaries, keywords, and wiki links.
-- **Individual documents remain the authoritative source** for detailed canon. Open the linked note for full detail on any NPC, faction, session, statblock, or idea.
-- Paths are relative to the vault root (e.g., `Factions/The Iron Fleet.md`, `Sessions/Aldermere Arc/Aldermere Arc Plan.md`).
+- **Individual documents remain the authoritative source** for detailed canon. Open the linked note for full detail on any NPC, faction, session, statblock, idea, or location.
+- Paths are relative to the vault root (e.g., `Factions/The Iron Fleet.md`, `Locations/Driftwood Isle.md`, `Sessions/Aldermere Arc/Aldermere Arc Plan.md`).
 
 ## Campaign Conventions
 

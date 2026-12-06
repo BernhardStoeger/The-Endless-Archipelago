@@ -53,13 +53,12 @@ Events are marked **[planned]** or **[played]** where distinguishable.
 - Iron Fleet sailors (2–4, dockside squad) and 2 Sarn partners (Bandits).
 
 ### Locations
-- **Harbor's Rest** — town on Driftwood Isle.
-- **Driftwood Isle** — home island at the arc's start.
+- **Driftwood Isle** — home island at the arc's start ([[Locations/Driftwood Isle|Driftwood Isle]]): the port town of Harbor's Rest (~1,000) plus the villages of Gullspit (~90) and The Anvil (~40), and the unoccupied Widow's Hook shrine.
+- **Harbor's Rest** — the port town on Driftwood Isle (~1,000); the Salty Dog, the market square, and Dock 4 are all here.
 - **The Salty Dog** — tavern.
 - **Market square** — clue-gathering hub.
 - **Dock 4** — Lyra's holding location (grey banners, iron gates).
-- **The Marrow's Grace** — Elias's black-hulled ship (wood shifts when he is
-  near; Iron Fleet crates in the hold).
+- **The Marrow's Grace** — Elias's black-hulled ship (wood shifts when he is near; Iron Fleet crates in the hold).
 
 ### Encounters
 - **Alley ambush** — Sarn + 2 Bandits; narrow-lane tactics; rob, not kill.

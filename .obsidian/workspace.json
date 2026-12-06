@@ -11,14 +11,14 @@
             "id": "a161b41ff9cae750",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Sessions/First Session/First Session.md",
-                "mode": "preview",
-                "source": false
+                "aFile": "Locations/_Index.md",
+                "bFile": "Locations/_Index.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "First Session"
+              "icon": "diff",
+              "title": "Diff: _Index  (Working Tree)"
             }
           }
         ]
@@ -198,6 +198,10 @@
   },
   "active": "a161b41ff9cae750",
   "lastOpenFiles": [
+    "Locations/_Index.md",
+    "Sessions/First Session/First Session.md",
+    "Locations/Driftwood Isle.md",
+    "Locations",
     "NPCs/Grand Admiral Ostrid Kettel.md",
     "NPCs/_Index.md",
     "NPCs/Adjudicator Haline Voss.md",
@@ -224,9 +228,6 @@
     "Encounters",
     "Ideas",
     "Sessions/_Index.md.md",
-    "Factions/_Index.md.md",
-    "NPCs/_Index.md.md",
-    "Sessions/First Session/First Session.md",
     "sessions/Aldermere Arc",
     "Sessions/Aldermere Arc",
     "Pictures/Captain Elias Veyne.webp",
@@ -234,7 +235,6 @@
     "Custom Statblocks/Iron Fleet",
     "Custom Statblocks",
     "Sessions/First Session",
-    "NPCs/Captain Elias Old Crew",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
