@@ -10,37 +10,102 @@
 
 - **Brin** (barkeep) — missing a leg, wary, keeps glancing at the door. Knows everyone's business.
 - **Old Tom** (dockhand) — grumbling about tribute. Can confirm the patrol ship's been "asking questions" about who sails out of this port.
-- **Kael** (fisherman, hunched in the corner) — his daughter **Lyra** was taken by Iron Fleet sailors on a "stolen nets" charge. When players try to talk to him he is too scared to say anything, except if he is pressed (intimidation or persuasion) he talks. He'll offer his fishing net (the bribe item from Scene 2) if they promise to get Lyra back.
+- **Kael** (fisherman, hunched in the corner) — his daughter **Lyra** was taken by Iron Fleet sailors on a "stolen nets" charge. When players try to talk to him he is too scared to say anything, except if he is pressed (intimidation or persuasion) he talks. He remembers three big sailors in grey coats dragging her past the fish stalls and heading **south, toward the waterfront** — but that's all he saw before the crowd swallowed them. He'll offer his fishing net (the bribe item from Scene 2) if they promise to get Lyra back.
 - **Notice board:** "Sailor needed for coastal run — pay on delivery," a wanted poster for a Red Legion smuggler, and a faded Free Captains recruitment flyer.
 
 **The hook:** Brin slides a tankard over and drops his voice:
 
-> _"The Black Brigades took a fisherman's daughter for 'stealing nets.' Holding her at the docks. If you can get her back, I'll recommend you to a good captain."_
+> _"The Black Brigades took a fisherman's daughter for 'stealing nets.' Grabbed her right off the market square. I don't know where they're holding her. But if you can find her and get her back, I'll recommend you to a good captain."_
 
 **Player check-in (table talk, not a roll):** each player states why they're in Harbor's Rest and why they want to get on a ship. Brin, Old Tom, and the notice board are all legitimate answers to "who do I sign with?" — the session answers that question for them.
 
 **Gathering intel before they leave (optional beats, not required):**
 
 - **Old Tom confirms the charge.** A DC 8 Investigation, or simply asking the right question, and he'll lean in: the patrol ship has been asking specifically about **Kael's nets**, and the "charge" was signed by a lieutenant in person. This makes the docks scene feel connected, not random.
-- **Kael in the corner.** If players approach him, he's terrified and won't speak freely. A DC 10 Persuasion (or Intimidation) gets him to talk. In exchange for a promise to get Lyra back, he presses his **fishing net** into their hands — "they'll take it, they always take something." This is the pre-built bribe for Scene 2's Negotiate option, and it turns Kael from a plot device into a person.
+- **Kael in the corner.** If players approach him, he's terrified and won't speak freely. A DC 10 Persuasion (or Intimidation) gets him to talk. He remembers them heading **south, toward the waterfront**, but can't say more. In exchange for a promise to get Lyra back, he presses his **fishing net** into their hands — "they'll take it, they always take something." This is the pre-built bribe for Scene 2's Negotiate option, and it turns Kael from a plot device into a person.
 - **The notice-board job.** The "coastal run — pay on delivery" poster is real: a merchant wants cargo escorted past the outer shoals. Picking it up is a legitimate side-thread and a reason the Iron Fleet is watching the docks. Ignoring it is fine — it's a hook for later, not a gate.
 
 **The "do nothing" branch.** If the players have no interest in Lyra, the session does not collapse. Brin still recommends them to a captain via the notice-board job or Old Tom's contact. The Lyra rescue is the *strongest* path to Elias, but not the only door.
 
 ---
 
-## Scene 1.5 — The Walk to the Docks
+## Scene 1.5 — The Market
 
-**Read aloud (transition):**
+**Read aloud (opening):**
 
-> The street between the tavern and the docks is narrow, cobbled, slick with the morning tide. A market square: a fishmonger with a scale and a knife, a rope seller, a woman haggling over salted cod. Every few feet, the fog thickens. From the pier you can hear the slow grind of an anchor chain — the black-hulled patrol ship is still at the end of the pier, and one of its sailors is on the quay, talking to the fishmonger.
+> The market square is alive. Fish scales glinting on the cobbles, a rope seller coiling thick hemp, a woman haggling over salted cod while her child tugs her apron. The fog drifts in from the pier like a slow tide, swallowing the far end of the square. From the quay you can hear the grind of an anchor chain — the black-hulled patrol ship is still moored, and one of its sailors is on the dock, talking to the fishmonger.
+> 
+> You're looking for the fisherman's daughter. But nobody here will just *tell* you where she is. You'll have to find out.
 
-**A single optional complication:** the Fleet sailor is "helping himself" to a basket of fish on the grounds of a "shortage." Players can:
+**The goal:** Players need to identify **Dock 4** as Lyra's holding location. No single NPC hands them the answer. They need to piece together 2–3 partial clues, or fall for Sarn's lie.
 
-- **Step in** — DC 10 Persuasion or Intimidation to de-escalate. Success earns the fishmonger's gratitude and a quiet rumor: *"That lieutenant's been here three days, and he's not just collecting. Ask anyone who hasn't lost something yet."* Failure means the sailor takes the fish and **memorizes their faces** (a seed for later).
-- **Walk past** — no cost, but the sailor watches them go, and the fishmonger's face closes like a door.
+---
 
-Either way, the scene ends with the players at the edge of the dock, the camp ahead, and the sound of the anchor chain fading as the patrol ship's gangplank is raised.
+##### NPCs in the Market
+
+| NPC | What they know | What they don't / won't say |
+|---|---|---|
+| **Marta**, fish-stall vendor | Saw the sailors grab Lyra. Remembers them heading *toward the waterfront*. Shaken, keeps wiping down her counter. | Doesn't know the specific dock. Just "the water." |
+| **Old Tom** (again, now sitting on a crate by the rope seller) | Knows the Black Brigades' pattern: *"They hold 'prisoners' at Dock 4. Always been. Grey banners, iron gates."* Will only say this if players show him the wanted poster from the notice board (the Red Legion smuggler) — he recognizes the seal. | Won't volunteer it. Needs a reason to talk. |
+| **Sarn the Thug** (see below) | Claims to know the exact location. | Lies. |
+| **A Black Brigade sailor** still on the quay | Collecting "stolen nets" from other fishers. If confronted or observed, he mutters *"Dock 4, hold your tongue"* — overheard with a DC 8 Perception check from the stall area. | Doesn't know the party exists. |
+| **Kael** (if he followed them out, or is found near the fish stalls) | "South, toward the waterfront." Terrified. Offers the net. | That's it. |
+
+**Design note:** The sailor and Old Tom are the two *real* clues. Marta is a soft confirmation. The thug is the trap. If players only talk to Marta and the thug, they walk straight into the ambush with no real info. If they talk to Marta + Old Tom, they already know it's Dock 4 and can *refuse* the thug. This makes the thug a test of whether they're gathering enough info before acting.
+
+---
+
+##### Sarn — The Thug
+
+**Appearance:** Lean, quick hands, a half-smile that doesn't reach his eyes. Wears a stolen Iron Fleet cap "for luck." Moves like a man who's picked pockets in every port on the coast.
+
+**The pitch:** He corners them near the spice stalls, casual, like he's been waiting.
+
+> *"Heard you're looking for the fisher-girl. Lucky for you, I know a guy on the Black Brigades' payroll. I can get you to the right dock, save you an hour of poking around. All I need is a cut when you're done. Say… whatever you're paid."*
+
+He's not *lying* about knowing a dock. He's lying about *which* one and about his "connections." He genuinely knows the market well. He just doesn't care where Lyra is.
+
+**If players refuse:** He shrugs, walks off. No cost. They can still find the answer through Old Tom or the sailor.
+
+**If players accept:** He leads them off the square, into a narrow lane between a chandler's shop and a row of narrow houses.
+
+---
+
+##### The Alley Ambush
+
+**The lane:** Maybe 6 ft wide, dead-ends at a low brick wall. Cobbles slick with morning dew. A stack of empty barrels blocks the far end. Two of Sarn's partners step out from behind the barrels:
+
+- **One with a short club** (Bandit stat block)
+- **One with a knife** (Bandit stat block)
+
+> *"Right then. Bags, coin, and whatever fancy kit you're carrying. Leave the girl out of it — we don't know her."*
+
+**Sarn himself** is behind them at the market end of the lane, blocking the exit. He's a standard Bandit but **won't fight** — he's a collector, not a killer. If the party turns on him, he bolts the moment one of his partners falls.
+
+**Encounter mechanics:**
+
+- **The lane is the key.** It's narrow. If the party is 3–4, only 2 can face the ambushers at once. The third/fourth are squeezed against the wall.
+- **First round choice (per player):** Fight in the lane (disadvantage on Dexterity saves — tripping over barrels, but advantage on melee attacks because the lane is enclosed) OR back out toward the market (Sarn blocks the exit, but the lane opens up and the party regains positioning).
+- **The "rob" vs. "kill" line:** Sarn's partners want *stuff*, not bodies. They fight to survive and loot, not to execute. This keeps it tense but recoverable.
+
+**Consequences if the party loses:**
+
+- Gear is gone for the rest of the session (or they must buy back / retrieve it).
+- **Sarn now knows their names and that they're after Lyra.** He can surface later — selling info to the Iron Fleet, showing up at Dock 4, or being the reason the Black Brigades are on higher alert when the players arrive.
+
+**Consequences if the party wins:**
+
+- They get their stuff back, plus Sarn's coin purse: a few gp, the stolen Iron Fleet cap, and a **crude map** of the docks he uses to find "jobs." If they examine it, it actually *does* mark Dock 4. So the ambush still pays off informationally, just at a cost.
+
+---
+
+##### The "Do Nothing" Safety Valve
+
+If players refuse Sarn and don't talk to Old Tom or the sailor, they can still leave the market. Brin will still make his recommendation via the notice-board job or Old Tom's contact (back at the tavern). The Lyra rescue is the *strongest* path to Elias, not the only door.
+
+**Read aloud (transition to Scene 2, once players know it's Dock 4):**
+
+> The street between the market and the docks is narrow, cobbled, slick with the morning tide. Every few feet, the fog thickens. Ahead: the smell of tar and rope, the creak of a gangplank, the low murmur of sailors bickering over stolen fish. A canvas tent. Crates stacked as a barricade. And the sound of the anchor chain fading as the patrol ship's gangplank is raised.
 
 ---
 
@@ -180,7 +245,7 @@ The session ends as _The Marrow's Grace_ puts Harbor's Rest behind her and the f
 
 **Pacing guide (≈60–70 min of play):**
 - Scene 1, Tavern (15 min)
-- Scene 1.5, Town walk (5 min)
+- Scene 1.5, Market exploration (10–15 min)
 - Scene 2, Docks (20–30 min)
 - Rourke encounter (10 min)
 - Elias's rescue (5 min)
@@ -198,8 +263,6 @@ The session ends as _The Marrow's Grace_ puts Harbor's Rest behind her and the f
 - Elias's connection to the Free Captains.
 
 **Next session hook:** Rourke's lamp on the far shore. Next session opens with the chase.
-
----
 
 ## Stat Blocks
 
