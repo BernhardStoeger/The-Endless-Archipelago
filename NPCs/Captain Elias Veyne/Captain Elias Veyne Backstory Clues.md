@@ -9,10 +9,10 @@
 **What It Reveals:**
 
 - The logbook belongs to **Lieutenant Harkin**, Elias’s former superior in the Iron Fleet.
-- Entries detail Elias’s **undercover mission** infiltrating the Free Sails and his growing suspicions about the Iron Fleet’s true operations.
+- Entries detail Elias’s **undercover mission** infiltrating the Free Captains and his growing suspicions about the Iron Fleet’s true operations.
 - A **final, frantic entry** describes Elias’s discovery of the **Cult’s sacrifice ritual** and his attempt to expose it. The last line reads:
     
-    > _"He knows too much. The Fleet cannot allow this. Burn the evidence. The Tidecaller must be silenced."_
+    > _“He knows too much. The Fleet cannot allow this. Burn the evidence. The Tidecaller must be silenced.”_
     
 - The logbook ends abruptly, with **bloodstains on the final pages**, hinting at a violent confrontation.
 
@@ -28,7 +28,7 @@
 
 **Where to Find It:**
 
-- Overheard in **taverns or dockside brothels** where the crew (or other Free Sail pirates) frequent.
+- Overheard in **taverns or dockside brothels** where the crew (or other Free Captains pirates) frequent.
 - Spoken by a **fellow survivor** of the Iron Fleet’s betrayal, now hiding in a port city.
 - Mentioned by a **Tideborn Monk** or a **rogue Iron Fleet deserter** who knew Elias in his past life.
 

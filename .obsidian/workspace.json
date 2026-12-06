@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Factions/The Drowned God's Cult.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Drowned God's Cult"
+              "title": "README"
             }
           }
         ]
@@ -198,17 +198,21 @@
   },
   "active": "a161b41ff9cae750",
   "lastOpenFiles": [
-    "Factions/test.md",
-    "Factions/The Drowned God's Cult.md",
     "Factions/_Index.md",
-    "Encounters/_Index.md.md",
+    "Factions/Infos/The Code of the Tides.md",
+    "README.md",
+    "Factions/The Free Captains.md",
+    "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
+    "Ideas/_Index.md",
+    "Ideas/Orchester Ship.md",
     "Sessions/_Index.md",
+    "Factions/The Drowned God's Cult.md",
+    "NPCs/_Index.md",
+    "Factions/test.md",
+    "Encounters/_Index.md.md",
     "NPCs/Captain Elias Veyne/Captain Elias Old Crew/Captain Elias Veyne Old Crew.md",
     "NPCs/Captain Elias Veyne/Captain Elias Old Crew/Aris Thorne.md",
     "NPCs/Captain Elias Veyne/Captain Elias Old Crew",
-    "NPCs/_Index.md",
-    "Ideas/Orchester Ship.md",
-    "Ideas/_Index.md",
     "Ideas/_Index..md",
     "Encounters/_Index.md",
     "Custom Statblocks/_Index.md",
@@ -217,12 +221,8 @@
     "Encounters",
     "Ideas",
     "Sessions/_Index.md.md",
-    "Factions/The Free Captains.md",
-    "Factions/Infos/The Code of the Tides.md",
     "Factions/_Index.md.md",
     "NPCs/_Index.md.md",
-    "README.md",
-    "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
     "Sessions/First Session/First Session.md",
     "sessions/Aldermere Arc/Aldermere Arc Plan.md",
     "sessions/Aldermere Arc",

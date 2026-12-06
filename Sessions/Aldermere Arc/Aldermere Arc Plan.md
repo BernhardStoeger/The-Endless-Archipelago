@@ -121,7 +121,7 @@ The two major powers are **not directly fighting on the island yet** — they ar
 
 ## Arc Phases
 
-### Phase 1 — The Crossing (Sessions 1–2, Level 1 → 2)
+### Phase 1 — The Crossing (Sessions 1–2, Level 3)
 
 **What the players do:**
 - Elias teaches them: rigging, navigation, watch rotations, how to fight on a moving deck. They learn the ship, the compass, each other.
@@ -145,7 +145,7 @@ Mid-crossing, the compass does something it shouldn't. It points at the island, 
 
 ---
 
-### Phase 2 — Arrival (Sessions 2–3, Level 2 → 3)
+### Phase 2 — Arrival (Sessions 2–3, Level 3 → 4)
 
 **What the players do:**
 - They dock. The harbor is *wrong* — two foreign flags, a city that can't decide who's in charge. The harbor master doesn't know whose toll to collect. The market is half-closed.
@@ -168,7 +168,7 @@ The players are *shown* three options:
 
 ---
 
-### Phase 3 — The Web (Sessions 3–4, Level 3 → 4)
+### Phase 3 — The Web (Sessions 3–4, Level 4)
 
 **What the players do:**
 - Maren asks them for help — not a quest, a *favor.* "I need someone to go to the outer villages and talk to the people the Legion's agents have been talking to. I need them to know the truth."
@@ -188,7 +188,7 @@ The players find the letter (or overhear the handover, or catch him meeting a co
 
 ---
 
-### Phase 4 — The Convoy Raid (Sessions 4–5, Level 4 → 5)
+### Phase 4 — The Convoy Raid (Sessions 4–5, Level 4)
 
 **What the players do:**
 - The players are **informed in advance** that a Red Legion raid on an Iron Fleet supply convoy is planned. They get a date, a rough location in the strait, a description of the Legion's fleet size. They have a window (one or two sessions) to decide what to do: get on the convoy, position themselves in the strait, warn the convoy captain, try to talk to Vessa, or just be there when it happens.
@@ -220,7 +220,7 @@ The set-piece. The convoy is hit. The players are in the middle of it. Vessa's f
 
 ---
 
-### Phase 5 — The Coup (Sessions 5–6+, Level 5)
+### Phase 5 — The Coup (Sessions 5–6+, Level 4 - 5)
 
 **What the players do:**
 - Soren moves to seize the throne by force. The warship is in the harbor. Rourke is the Fleet's face — he's been promoted. He's the one imposing the lockdown, standing between the players and the throne room.
@@ -246,13 +246,13 @@ The players win the fight *and* the argument. Both. Rourke is the final *combat*
 
 ## Pacing Summary
 
-| Phase | Sessions | Level | Player Focus | Off-Screen | Set-Piece |
-|---|---|---|---|---|---|
-| **1. The Crossing** | 1–2 | 1 → 2 | Learn the ship, Elias, each other. Small encounter. Notice the compass. | Fleet envoy dispatched. Legion agents sent. King dead. | **The Compass Speaks.** |
-| **2. Arrival** | 2–3 | 2 → 3 | Dock. Meet Maren. Supply cart escort to the villages. See both factions. | Soren negotiating. Vessa recruiting. | **The Village.** |
-| **3. The Web** | 3–4 | 3 → 4 | Investigate. Find the letter. Confront Elias. | Fleet pressing for garrison. Vessa planning raid. Maren building coalition. | **The Confrontation with Elias.** |
-| **4. The Convoy Raid** | 4–5 | 4 → 5 | Plan and intervene. The big fight. Political fallout. | Warship arrives. Soren declares provisional governance. | **The Raid.** |
-| **5. The Coup** | 5–6+ | 5 | Get the letter to the people. Fight Rourke. The choice. | Soren seizing the throne. Vessa rallying. Maren in the streets. | **Rourke at the Gate.** |
+| Phase                  | Sessions | Level | Player Focus                                                             | Off-Screen                                                                  | Set-Piece                         |
+| ---------------------- | -------- | ----- | ------------------------------------------------------------------------ | --------------------------------------------------------------------------- | --------------------------------- |
+| **1. The Crossing**    | 1–2      | 3     | Learn the ship, Elias, each other. Small encounter. Notice the compass.  | Fleet envoy dispatched. Legion agents sent. King dead.                      | **The Compass Speaks.**           |
+| **2. Arrival**         | 2–3      | 3 → 4 | Dock. Meet Maren. Supply cart escort to the villages. See both factions. | Soren negotiating. Vessa recruiting.                                        | **The Village.**                  |
+| **3. The Web**         | 3–4      | 4     | Investigate. Find the letter. Confront Elias.                            | Fleet pressing for garrison. Vessa planning raid. Maren building coalition. | **The Confrontation with Elias.** |
+| **4. The Convoy Raid** | 4–5      | 4     | Plan and intervene. The big fight. Political fallout.                    | Warship arrives. Soren declares provisional governance.                     | **The Raid.**                     |
+| **5. The Coup**        | 5–6+     | 4 - 5 | Get the letter to the people. Fight Rourke. The choice.                  | Soren seizing the throne. Vessa rallying. Maren in the streets.             | **Rourke at the Gate.**           |
 
 ---
 

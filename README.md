@@ -1,14 +1,74 @@
-# The-Endless-Archipelago
+# The Endless Archipelago
 
+## Campaign Overview
 
-# Premise
+A longer‑running D&D 5e campaign for four players and one DM. The world is a vast, water‑dominated planet of many islands of varying size — a One‑Piece‑like setting. Islands are fixed in place (they do not float around), with a few exceptions.
 
-- Longer running DnD campaign for four Players and one DM
--  The world is similar to one piece, a planet with a lot of water and a lot of islands of different sizes. Except for a few exceptions, the islands should be fixed and not float around.  
+The party of four players begins on a small island, each player sailing for their own personal reasons. **Captain Elias Veyne** — a DM NPC, strong but not overpowered — arrives searching for a crew. His ship, *The Marrow's Grace*, becomes the party's mobile base. Beyond Elias, the party starts with no other crew.
 
+The campaign's central tension is freedom of the seas versus tyranny and control, played out through a web of rival factions (see the Major Factions section below).
 
-# Beginning
+## World Overview
 
-The group starts at a small island. They all have their own personal reason why they want to sail and explore the world.
+- A planet of open ocean dotted with fixed islands of many sizes; navigation, trade, and control of sea lanes are central.
+- The archipelago was largely created by the **Great Drowning**, a cataclysmic flood (see [[The Drowned God's Cult]]).
+- Power over the seas is contested by four rival factions: the **Iron Fleet** (law and tribute), the **Free Captains** (freedom and the Code), the **Pirate King's Red Legion** (terror), and the **Drowned God's Cult** (awakening a sealed god).
+- The **Tideborn Monks** stand apart — ascetics who see the sea as a sacred cycle of birth and death, heal drowning victims, warn of storms, and unofficially enforce the Free Captains' Code ([[The Tideborn Monks]]).
+- Key anchor locations named across the notes: **Driftwood Isle / Harbor's Rest** (starting island), **Veldros on the Sovereign's Spire** (Iron Fleet capital), **Scarlet Isle** (Red Legion), the **Veil Islands** (Tideborn Monks), the **Whirlpool Archipelago** (Free Captains), and **Aldermere Isle** (planned arc setting).
 
-[[Captain Elias Veyne]] searches for a crew and just arrived. He will be a DM NPC who is strong but not overpowered. He has his own ship which from here on is the base for the party. Other than him there is no other crew.
+## Player Characters
+
+No individual player character sheets are documented in the campaign yet — the notes record only "four players" who have each joined the voyage for their own reasons. The party's anchor NPC and de facto leader is **Captain Elias Veyne** ([[Captain Elias Veyne]]), the DM‑run captain of *The Marrow's Grace*.
+
+## Current Campaign State
+
+**Status:** The campaign has **not yet begun** — no session has been played. All documented events below are *planned* (prepared reference material), not yet established as having occurred.
+
+- **Session 1 — Driftwood Isle** (planned, level 3): On a fabricated "stolen nets" charge, the Iron Fleet's Black Brigades seize fisherman Kael's daughter Lyra. The players trace her to Dock 4, face Lieutenant Rourke Steel, are rescued by Elias Veyne, and sign on aboard *The Marrow's Grace*. See [[Sessions/First Session/First Session|First Session]].
+- **Aldermere Arc** (planned, 6–8 sessions, levels 3→5): A succession crisis among the late king's three heirs — Soren (Iron Fleet‑backed), Vessa (Red Legion‑backed), and Maren (no faction). Elias hides a letter naming Maren as intended successor; Rourke Steel, promoted to garrison commander, is the final encounter. See [[Sessions/Aldermere Arc/Aldermere Arc Plan|Aldermere Arc Plan]].
+
+## Major Factions
+
+The factions most relevant to the current campaign:
+
+- **The Iron Fleet** — lawful‑neutral naval enforcers collecting tribute; the opening antagonist force (Black Brigades, Lt. Rourke Steel). [[The Iron Fleet]]
+- **The Free Captains** — neutral‑good confederation opposing the Fleet's rule; Elias's current affiliation. [[The Free Captains]]
+- **The Pirate King's Red Legion** — chaotic‑evil navy under Captain Veyla Duskbane; a looming threat driving the Aldermere arc. [[The Pirate King's Red Legion]]
+- **The Tideborn Monks** — lawful‑good ascetics tied to Elias's backstory and the compass. [[The Tideborn Monks]]
+- **The Drowned God's Cult** — neutral‑evil cult seeking to awaken Kraken's Maw; the deeper mystery behind Elias's ship bond. [[The Drowned God's Cult]]
+- **The Code of the Tides** — the Free Captains' code of law shaping reputation, trials, and faction conflict. [[The Code of the Tides]]
+
+## Active Storylines
+
+Ongoing threads drawn from the prepared material (all currently *planned*):
+
+- **Elias's ship bond and the Drowned God's Cult ritual** — the divine entity that bound him to *The Marrow's Grace*, his redemption, and the truth of the ritual ([[Captain Elias Veyne Backstory]]).
+- **The compass** — pulses and glows near liars, given by the Tideborn Monks; its origin is unexplained.
+- **Rourke Steel's grudge** — "The Fleet doesn't forget"; he is promoted to garrison commander in the Aldermere arc.
+- **The Aldermere succession crisis** — Soren vs. Vessa vs. Maren, the late king's letter, and the final choice of who rules.
+- **Iron Fleet corruption** — the tribute ledger as evidence; cult infiltration of the Fleet.
+- **Aris Thorne's clues** — the former first mate's logbook entry and the old crew's departure ([[Aris Thorne]]).
+
+## Campaign Documentation
+
+Category indexes for detailed discovery (each lists its documents, summaries, keywords, and links):
+
+- [[NPCs/_Index|NPCs]] — Captain Elias Veyne, Aris Thorne, and supporting backstory/clue documents.
+- [[Factions/_Index|Factions]] — the five factions plus The Code of the Tides.
+- [[Sessions/_Index|Sessions]] — Session 1 (Driftwood Isle) and the Aldermere Arc plan, with status, events, NPCs, encounters, and unresolved threads.
+- [[Custom Statblocks/_Index|Custom Statblocks]] — custom creature statblocks by faction (currently Lt. Rourke Steel, CR 6).
+- [[Ideas/_Index|Ideas]] — concept material such as the Orchester Ship.
+
+## Knowledge Navigation
+
+- Start here for the campaign overview and to find the right category.
+- Each **category index** (`_Index.md`) is the discovery layer: it lists the documents in that category with short summaries, keywords, and wiki links.
+- **Individual documents remain the authoritative source** for detailed canon. Open the linked note for full detail on any NPC, faction, session, statblock, or idea.
+- Paths are relative to the vault root (e.g., `Factions/The Iron Fleet.md`, `Sessions/Aldermere Arc/Aldermere Arc Plan.md`).
+
+## Campaign Conventions
+
+- **Language:** English.
+- **Status discipline:** Sessions distinguish **[played]** (confirmed occurred) from **[planned]** (not yet run); entries marked **[proposed]** are flagged in the source documents as not yet established canon.
+- **Canon discipline:** Indexes and this README use only documented information; undetermined fields are marked as such rather than filled with invention.
+- **Links:** Use Obsidian wiki links and accurate relative paths.

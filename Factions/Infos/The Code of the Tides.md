@@ -145,7 +145,7 @@ The Code isn’t black and white—interpretations vary, and debates are common
 1. Moral Dilemmas for the Players:
     
     - Should they help a drowning Iron Fleet soldier (breaking the Code’s "no aid to tyrants" rule)?
-    - Should they steal from a Free Sail ally to survive, even if it’s against the Code?
+    - Should they steal from a Free Captains ally to survive, even if it’s against the Code?
     - Should they turn in a crewmate who’s secretly a Cultist, or keep the peace among the crew?
 
 2. Reputation System:
@@ -182,15 +182,15 @@ The Code isn’t black and white—interpretations vary, and debates are common
 
 ### Breaking the Code: Consequences
 
-|Violation|Consequence|
+| Violation                       |Consequence|
 |---|---|
-|Slavery or Debt-Bondage|Exile from the Whirlpool, crew mutiny, or trial by combat.|
-|Refusing Aid to a Drowning Crew|Blacklisted from trade, storms summoned by the Monks.|
-|Betraying Your Crew|Drowning Judgment, ship seized, name erased from tavern songs.|
-|Raiding a Free Sail Ally|Blood feud, siege by rival crews, or "accidental" shipwrecks.|
-|Enslaving a Child|Public execution (thrown into the sea with weights).|
-|Stealing from a Fellow Captain|Duel to the death (first blood = forgiveness; second blood = death).|
-|Lying to the Tideborn Monks|Your compass (or equivalent) stops working; storms follow you.|
+| Slavery or Debt-Bondage         |Exile from the Whirlpool, crew mutiny, or trial by combat.|
+| Refusing Aid to a Drowning Crew |Blacklisted from trade, storms summoned by the Monks.|
+| Betraying Your Crew             |Drowning Judgment, ship seized, name erased from tavern songs.|
+| Raiding a Free Captain          |Blood feud, siege by rival crews, or "accidental" shipwrecks.|
+| Enslaving a Child               |Public execution (thrown into the sea with weights).|
+| Stealing from a Fellow Captain  |Duel to the death (first blood = forgiveness; second blood = death).|
+| Lying to the Tideborn Monks     |Your compass (or equivalent) stops working; storms follow you.|
 
 ---
 
@@ -207,7 +207,7 @@ The Code isn’t black and white—interpretations vary, and debates are common
     - He hates the Code but respects its spirit. He argues with Elias about how far to go in rebellion.
 3. Lady Veyla’s Spy, "Silas the Snake":
     
-    - A charming tiefling who poses as a Free Sail ally but reports to the Red Legion.
+    - A charming tiefling who poses as a Free Captain ally but reports to the Red Legion.
     - He knows the Code’s loopholes and uses them to infiltrate crews.
 4. Brother Kael of the Tideborn:
     
