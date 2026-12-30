@@ -11,10 +11,14 @@
             "id": "a161b41ff9cae750",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           },
           {
@@ -208,7 +212,11 @@
   },
   "active": "a161b41ff9cae750",
   "lastOpenFiles": [
+    "Players/_Index.md",
     "README.md",
+    "Players",
+    "NPCs/_Index.md",
+    "Sessions/_Index.md",
     "Sessions/Session 0.md",
     "Factions/The Pirate King's Red Legion.md",
     "Factions/Tribute Ledger Corruption.md",
@@ -221,9 +229,7 @@
     "Sessions/First Session/First Session.md",
     "Locations",
     "NPCs/Grand Admiral Ostrid Kettel.md",
-    "NPCs/_Index.md",
     "NPCs/Adjudicator Haline Voss.md",
-    "Sessions/_Index.md",
     "Factions/_Index.md",
     "Factions/Infos/The Code of the Tides.md",
     "Ideas/_Index.md",
@@ -235,7 +241,6 @@
     "NPCs/Captain Elias Veyne/Captain Elias Old Crew/Aris Thorne.md",
     "NPCs/Captain Elias Veyne/Captain Elias Old Crew",
     "Ideas/_Index..md",
-    "Encounters/_Index.md",
     "Encounters",
     "Ideas",
     "sessions/Aldermere Arc",
@@ -244,7 +249,6 @@
     "Pictures",
     "Custom Statblocks/Iron Fleet",
     "Custom Statblocks",
-    "Sessions/First Session",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]

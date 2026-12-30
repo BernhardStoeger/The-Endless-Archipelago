@@ -20,6 +20,8 @@ The campaign's central tension is freedom of the seas versus tyranny and control
 
 No individual player character sheets are documented in the campaign yet — the notes record only "four players" who have each joined the voyage for their own reasons. The party's anchor NPC and de facto leader is **Captain Elias Veyne** ([[Captain Elias Veyne]]), the DM‑run captain of *The Marrow's Grace*.
 
+Player character documents will live in the **Players** category: see [[Players/_Index|Players]] (currently empty — no PC sheets documented yet).
+
 ## Current Campaign State
 
 **Status:** The campaign has **not yet begun** — no session has been played. All documented events below are *planned* (prepared reference material), not yet established as having occurred.
@@ -57,6 +59,7 @@ Ongoing threads drawn from the prepared material (all currently *planned*):
 - [[Custom Statblocks/_Index|Custom Statblocks]] — custom creature statblocks by faction (currently Lt. Rourke Steel, CR 6).
 - [[Ideas/_Index|Ideas]] — concept material such as the Orchester Ship.
 - [[Locations/_Index|Locations]] — Driftwood Isle (the starting island and its settlements: Harbor's Rest, Gullspit, The Anvil, Widow's Hook) and Aldermere Isle (the planned arc setting: the city of Aldermere, the strait, and the outer villages).
+- [[Players/_Index|Players]] — player character documents (category created; no PC sheets documented yet).
 
 ## Knowledge Navigation
 
