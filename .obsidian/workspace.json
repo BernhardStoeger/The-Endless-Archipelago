@@ -11,14 +11,24 @@
             "id": "a161b41ff9cae750",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "bcae134a1bea6f29",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
               "state": {
-                "aFile": "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
-                "bFile": "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
-                "aRef": ""
+                "file": "README.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: Aldermere Arc Plan  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ]
@@ -115,12 +125,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Welcome.md",
+                "file": "Sessions/Session 0.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Welcome"
+              "title": "Ausgehende Links"
             }
           },
           {
@@ -158,13 +168,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md",
+                "file": "Sessions/Session 0.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Welcome"
+              "title": "Gliederung"
             }
           },
           {
@@ -198,21 +208,24 @@
   },
   "active": "a161b41ff9cae750",
   "lastOpenFiles": [
+    "README.md",
+    "Sessions/Session 0.md",
+    "Factions/The Pirate King's Red Legion.md",
+    "Factions/Tribute Ledger Corruption.md",
+    "Factions/The Iron Fleet.md",
+    "Factions/The Free Captains.md",
+    "Locations/Driftwood Isle.md",
     "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
     "Locations/Aldermere Isle.md",
     "Locations/_Index.md",
     "Sessions/First Session/First Session.md",
-    "Locations/Driftwood Isle.md",
     "Locations",
     "NPCs/Grand Admiral Ostrid Kettel.md",
     "NPCs/_Index.md",
     "NPCs/Adjudicator Haline Voss.md",
     "Sessions/_Index.md",
-    "Factions/Tribute Ledger Corruption.md",
-    "README.md",
     "Factions/_Index.md",
     "Factions/Infos/The Code of the Tides.md",
-    "Factions/The Free Captains.md",
     "Ideas/_Index.md",
     "Ideas/Orchester Ship.md",
     "Factions/The Drowned God's Cult.md",
@@ -223,9 +236,6 @@
     "NPCs/Captain Elias Veyne/Captain Elias Old Crew",
     "Ideas/_Index..md",
     "Encounters/_Index.md",
-    "Custom Statblocks/_Index.md",
-    "Ideas/_Index.md.md",
-    "Custom Statblocks/_Index.md.md",
     "Encounters",
     "Ideas",
     "sessions/Aldermere Arc",
