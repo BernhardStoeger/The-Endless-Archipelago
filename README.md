@@ -18,9 +18,13 @@ The campaign's central tension is freedom of the seas versus tyranny and control
 
 ## Player Characters
 
-No individual player character sheets are documented in the campaign yet — the notes record only "four players" who have each joined the voyage for their own reasons. The party's anchor NPC and de facto leader is **Captain Elias Veyne** ([[Captain Elias Veyne]]), the DM‑run captain of *The Marrow's Grace*.
+The party is four players; one PC is documented so far:
 
-Player character documents will live in the **Players** category: see [[Players/_Index|Players]] (currently empty — no PC sheets documented yet).
+- **Rivaan** — silver-draconic-ancestry Dragonborn, level 3 War Domain Cleric of **Tamara** (goddess of life, light, and mercy). Heavy armor; halberd or longsword and shield. Recognized as Tamara's chosen after seeing a silver dragon with sun-like eyes; he tracked clues about disturbed dragon graves to Driftwood Isle (the undisturbed grave in the Anvil quarry) and came to port after a dream of undead dragons flying out to sea. See [[Players/Rivaan]].
+
+The party's anchor NPC and de facto leader is **Captain Elias Veyne** ([[Captain Elias Veyne]]), the DM‑run captain of *The Marrow's Grace*.
+
+Player character documents live in the **Players** category: see [[Players/_Index|Players]].
 
 ## Current Campaign State
 
@@ -28,6 +32,7 @@ Player character documents will live in the **Players** category: see [[Players/
 
 - **Session 1 — Driftwood Isle** (planned, level 3): On a fabricated "stolen nets" charge, the Iron Fleet's Black Brigades seize fisherman Kael's daughter Lyra. The players trace her to Dock 4, face Lieutenant Rourke Steel, are rescued by Elias Veyne, and sign on aboard *The Marrow's Grace*. See [[Sessions/First Session/First Session|First Session]].
 - **Aldermere Arc** (planned, 6–8 sessions, levels 3→5): A succession crisis among the late king's three heirs — Soren (Iron Fleet‑backed), Vessa (Red Legion‑backed), and Maren (no faction). Elias hides a letter naming Maren as intended successor; Rourke Steel, promoted to garrison commander, is the final encounter. See [[Sessions/Aldermere Arc/Aldermere Arc Plan|Aldermere Arc Plan]].
+- **Final Arc — the Drowned God's incarnation**: the campaign's planned climax. The cult's Dragon Anchor Plot (desecrated dragon graves, resurrected dragons, dracolich inner circle) culminates in the incarnation of the Drowned God itself, fought at tier 2 / higher levels. See [[Factions/The Drowned God's Cult]].
 
 ## Major Factions
 
@@ -37,12 +42,12 @@ The factions most relevant to the current campaign:
 - **The Free Captains** — neutral‑good confederation opposing the Fleet's rule; Elias's current affiliation. [[The Free Captains]]
 - **The Pirate King's Red Legion** — chaotic‑evil navy under Captain Veyla Duskbane; a looming threat driving the Aldermere arc. [[The Pirate King's Red Legion]]
 - **The Tideborn Monks** — lawful‑good ascetics tied to Elias's backstory and the compass. [[The Tideborn Monks]]
-- **The Drowned God's Cult** — neutral‑evil cult seeking to awaken Kraken's Maw; the deeper mystery behind Elias's ship bond. [[The Drowned God's Cult]]
+- **The Drowned God's Cult** — neutral‑evil cult seeking to awaken Kraken's Maw; desecrating dragon graves to build the anchor‑body for its god's incarnation; the deeper mystery behind Elias's ship bond. [[The Drowned God's Cult]]
 - **The Code of the Tides** — the Free Captains' code of law shaping reputation, trials, and faction conflict. [[The Code of the Tides]]
 
 ## Active Storylines
 
-Ongoing threads drawn from the prepared material (all currently *planned*):
+Ongoing threads drawn from the prepared material (all currently *planned* unless noted):
 
 - **Elias's ship bond and the Drowned God's Cult ritual** — the divine entity that bound him to *The Marrow's Grace*, his redemption, and the truth of the ritual ([[Captain Elias Veyne Backstory]]).
 - **The compass** — pulses and glows near liars, given by the Tideborn Monks; its origin is unexplained.
@@ -50,6 +55,7 @@ Ongoing threads drawn from the prepared material (all currently *planned*):
 - **The Aldermere succession crisis** — Soren vs. Vessa vs. Maren, the late king's letter, and the final choice of who rules.
 - **Iron Fleet corruption** — the tribute ledger as evidence; cult infiltration of the Fleet.
 - **Aris Thorne's clues** — the former first mate's logbook entry and the old crew's departure ([[Aris Thorne]]).
+- **The undead dragon graves / the Dragon Anchor Plot** — the Drowned God's Cult desecrates dragon graves, harvesting dragon bone and essence as the anchor‑body for Kraken's Maw's incarnation; Rivaan's recurring dream of undead dragons flying out to sea is his entry point. Clues run Session 1 → Driftwood (Anvil quarry grave) → background in Aldermere → final arc climax. ([[Factions/The Drowned God's Cult]], [[Pantheon/Tamara]], [[Players/Rivaan]])
 
 ## Campaign Documentation
 
@@ -59,7 +65,8 @@ Ongoing threads drawn from the prepared material (all currently *planned*):
 - [[Custom Statblocks/_Index|Custom Statblocks]] — custom creature statblocks by faction (currently Lt. Rourke Steel, CR 6).
 - [[Ideas/_Index|Ideas]] — concept material such as the Orchester Ship.
 - [[Locations/_Index|Locations]] — Driftwood Isle (the starting island and its settlements: Harbor's Rest, Gullspit, The Anvil, Widow's Hook) and Aldermere Isle (the planned arc setting: the city of Aldermere, the strait, and the outer villages).
-- [[Players/_Index|Players]] — player character documents (category created; no PC sheets documented yet).
+- [[Players/_Index|Players]] — player character documents (currently: Rivaan).
+- [[Pantheon/_Index|Pantheon]] — deity documents (currently: Tamara, goddess of life, light, and mercy).
 
 ## Knowledge Navigation
 

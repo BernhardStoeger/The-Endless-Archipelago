@@ -11,14 +11,14 @@
             "id": "a161b41ff9cae750",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false
+                "aFile": "Players/_Index.md",
+                "bFile": "Players/_Index.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "README"
+              "icon": "diff",
+              "title": "Diff: _Index  (Working Tree)"
             }
           },
           {
@@ -212,10 +212,19 @@
   },
   "active": "a161b41ff9cae750",
   "lastOpenFiles": [
-    "Players/_Index.md",
     "README.md",
-    "Players",
+    "Factions/The Drowned God's Cult.md",
+    "Factions/_Index.md",
+    "Pantheon/Tamara.md",
+    "Players/Rivaan.md",
+    "NPCs/Captain Elias Veyne/Captain Elias Veyne.md",
+    "Players/_Index.md",
     "NPCs/_Index.md",
+    "Pantheon/_Index.md",
+    "Pantheon",
+    "NPCs/Captain Elias Veyne/Captain Elias Veyne Backstory.md",
+    "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
+    "Players",
     "Sessions/_Index.md",
     "Sessions/Session 0.md",
     "Factions/The Pirate King's Red Legion.md",
@@ -223,24 +232,16 @@
     "Factions/The Iron Fleet.md",
     "Factions/The Free Captains.md",
     "Locations/Driftwood Isle.md",
-    "Sessions/Aldermere Arc/Aldermere Arc Plan.md",
     "Locations/Aldermere Isle.md",
     "Locations/_Index.md",
     "Sessions/First Session/First Session.md",
     "Locations",
     "NPCs/Grand Admiral Ostrid Kettel.md",
     "NPCs/Adjudicator Haline Voss.md",
-    "Factions/_Index.md",
     "Factions/Infos/The Code of the Tides.md",
     "Ideas/_Index.md",
     "Ideas/Orchester Ship.md",
-    "Factions/The Drowned God's Cult.md",
-    "Factions/test.md",
-    "Encounters/_Index.md.md",
-    "NPCs/Captain Elias Veyne/Captain Elias Old Crew/Captain Elias Veyne Old Crew.md",
-    "NPCs/Captain Elias Veyne/Captain Elias Old Crew/Aris Thorne.md",
     "NPCs/Captain Elias Veyne/Captain Elias Old Crew",
-    "Ideas/_Index..md",
     "Encounters",
     "Ideas",
     "sessions/Aldermere Arc",
@@ -248,7 +249,6 @@
     "Pictures/Captain Elias Veyne.webp",
     "Pictures",
     "Custom Statblocks/Iron Fleet",
-    "Custom Statblocks",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]

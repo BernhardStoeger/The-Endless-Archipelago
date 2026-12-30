@@ -7,14 +7,14 @@
 - **Document**: `Factions/The Drowned God's Cult.md` — [[The Drowned God's Cult]]
 - **Aliases**: Not documented.
 - **Summary**: Neutral evil cult worshipping Kraken's Maw, a god-like entity sealed away after the Great Drowning (the cataclysmic flood that created most of the archipelago's islands). They believe awakening it will "purify" the world by drowning, with the faithful rising as Drowned Ones (undead servants) to rule the new watery world.
-- **Goals**: Awaken Kraken's Maw; raise drowned sailors as undead husks; poison wells and sabotage ships to create more drowning sacrifices.
+- **Goals**: Awaken Kraken's Maw; raise drowned sailors as undead husks; poison wells and sabotage ships to create more drowning sacrifices; desecrate dragon graves across the archipelago, harvesting dragon bone and essence and raising the dead dragons themselves as undead servants — the anchor/vessel for the Drowned God's incarnation (see the Dragon Anchor Plot).
 - **Leadership**: Not documented; the cult plants agents (e.g., infiltrating the Iron Fleet).
 - **Territory**: The Sunken Cathedral (submerged temple complex near the Abyssal Maw whirlpool); visible strongholds on islands with black sands littered with petrified bones.
 - **Allies**: Not documented (infiltrates the Iron Fleet rather than openly allying).
 - **Enemies**: Despised by the Tideborn Monks; their creators are hunted by the Free Captains (per [[The Tideborn Monks]] and [[The Code of the Tides]]).
-- **Influence**: Small in numbers but growing; subtle presence (missing sailors, strange tides, fishermen who return "wrong"); rituals require specific artifacts (e.g., the Crown of Tides) and blood sacrifices.
-- **Storylines**: The Great Drowning; the Crown of Tides relic; Iron Fleet infiltration; player hooks (drowned village, hidden ritual site, hired to stop a cultist sinking a ship).
-- **Keywords**: Kraken's Maw, Great Drowning, Drowned Ones, Sunken Cathedral, Abyssal Maw, black sands, necromancy, Crown of Tides, blood sacrifice, neutral evil.
+- **Influence**: Small in numbers but growing; subtle presence (missing sailors, strange tides, fishermen who return "wrong"); rituals require specific artifacts (e.g., the Crown of Tides) and blood sacrifices. Escalation ladder: lesser undead dragon husks appear early as omens (including in Rivaan's dreams); true dracoliches belong to the cult's inner circle.
+- **Storylines**: The Dragon Anchor Plot [established by the DM]: desecrated dragon graves are ritual components; the resurrected dragons form the anchor/vessel for Kraken's Maw's incarnation; the Final Arc climax is the god's manifestation. Clue ladder (planned): Session 1 cult cargo on the *Pale Meridian*, Iron Fleet infiltration; Driftwood Isle (undisturbed Anvil quarry grave, Rivaan's dreams); Aldermere Arc (atmosphere only — no cult involvement); later arcs (ritual sites, drowned villages, inner-circle dracolich); Final Arc incarnation. Also: the Great Drowning; the Crown of Tides relic; Iron Fleet infiltration; player hooks (drowned village, hidden ritual site, hired to stop a cultist sinking a ship).
+- **Keywords**: Kraken's Maw, Great Drowning, Drowned Ones, Sunken Cathedral, Abyssal Maw, black sands, necromancy, Crown of Tides, blood sacrifice, neutral evil, Dragon Anchor Plot, dragon grave desecration, dracolich, undead dragons, incarnation, Elias, Rivaan, Pale Meridian.
 
 ## The Free Captains
 
